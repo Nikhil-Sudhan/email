@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gmail - Congratulations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn" aria-label="Menu"><span class="material-icons-outlined">menu</span></button>
+        <a class="logo" href="#" aria-label="Gmail">
+          <img src="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_1x_r5.png" alt="Gmail" class="gmail-lockup" width="109" height="40" />
+        </a>
+      </div>
+      <div class="search-wrap">
+        <div class="search-bar">
+          <span class="material-icons-outlined search-icon">search</span>
+          <input type="text" placeholder="Search mail" readonly />
+          <span class="material-icons-outlined filter-icon">tune</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn" aria-label="Support"><span class="material-icons-outlined">help_outline</span></button>
+        <button class="icon-btn" aria-label="Settings"><span class="material-icons-outlined">settings</span></button>
+        <button class="icon-btn" aria-label="Google apps"><span class="material-icons-outlined">apps</span></button>
+        <button class="avatar" aria-label="Account">N</button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <aside class="sidebar-left">
+        <button class="compose-btn">
+          <span class="material-icons-outlined">edit</span>
+          Compose
+        </button>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#">
+            <span class="material-icons-outlined">inbox</span>
+            <span class="nav-label">Inbox</span>
+            <span class="nav-count">189</span>
+          </a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">star_border</span><span class="nav-label">Starred</span></a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">schedule</span><span class="nav-label">Snoozed</span></a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">send</span><span class="nav-label">Sent</span></a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">drafts</span><span class="nav-label">Drafts</span></a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">shopping_bag</span><span class="nav-label">Purchases</span></a>
+          <a class="nav-item" href="#"><span class="material-icons-outlined">expand_more</span><span class="nav-label">More</span></a>
+        </nav>
+        <div class="labels-section">
+          <div class="labels-header">
+            <span>Labels</span>
+            <button class="icon-btn small" aria-label="Create label"><span class="material-icons-outlined">add</span></button>
+          </div>
+          <a class="nav-item" href="#">
+            <span class="material-icons-outlined label-icon">label</span>
+            <span class="nav-label">Sponsors</span>
+          </a>
+        </div>
+        <button class="upgrade-btn">
+          <span class="material-icons-outlined">cloud</span>
+          Upgrade
+        </button>
+      </aside>
+
+      <main class="email-main">
+        <div class="email-toolbar">
+          <div class="toolbar-left">
+            <button class="icon-btn" aria-label="Back"><span class="material-icons-outlined">arrow_back</span></button>
+            <button class="icon-btn" aria-label="Archive"><span class="material-icons-outlined">archive</span></button>
+            <button class="icon-btn" aria-label="Report spam"><span class="material-icons-outlined">report</span></button>
+            <button class="icon-btn" aria-label="Delete"><span class="material-icons-outlined">delete</span></button>
+            <button class="icon-btn" aria-label="Mark unread"><span class="material-icons-outlined">mail</span></button>
+            <button class="icon-btn" aria-label="Snooze"><span class="material-icons-outlined">schedule</span></button>
+            <button class="icon-btn" aria-label="Add to tasks"><span class="material-icons-outlined">task</span></button>
+            <button class="icon-btn" aria-label="Move to"><span class="material-icons-outlined">drive_file_move</span></button>
+            <button class="icon-btn" aria-label="Labels"><span class="material-icons-outlined">label</span></button>
+            <button class="icon-btn" aria-label="More"><span class="material-icons-outlined">more_vert</span></button>
+          </div>
+          <div class="toolbar-right">
+            <span class="pagination">12 of 1,134</span>
+            <button class="icon-btn" aria-label="Newer"><span class="material-icons-outlined">chevron_left</span></button>
+            <button class="icon-btn" aria-label="Older"><span class="material-icons-outlined">chevron_right</span></button>
+          </div>
+        </div>
+
+        <article class="email-view">
+          <header class="email-meta">
+            <div class="email-meta-top">
+              <div class="sender-block">
+                <h1 class="sender-name">Vemana IEEE <span class="sender-email">&lt;team@vemanaieee.in&gt;</span></h1>
+                <div class="recipient-line">
+                  <span>to nikhil.sudhan.jeeva@gmail.com</span>
+                  <span class="material-icons-outlined dropdown-sm">arrow_drop_down</span>
+                </div>
+              </div>
+              <div class="email-meta-right">
+                <span class="timestamp">Fri, Apr 25, 2025, 11:15 AM <span class="time-ago">(6 days ago)</span></span>
+                <button class="icon-btn" aria-label="Star"><span class="material-icons-outlined">star_border</span></button>
+                <button class="icon-btn" aria-label="Reply"><span class="material-icons-outlined">reply</span></button>
+                <button class="icon-btn" aria-label="More"><span class="material-icons-outlined">more_vert</span></button>
+              </div>
+            </div>
+          </header>
+
+          <div class="email-body-card">
+            <h2 class="email-title">Congratulations, Nikhil Sudhan J! 🎉</h2>
+            <p>Hi Nikhil,</p>
+            <p>We’re thrilled to inform you that you have been selected to participate in <strong>Vemana IEEE 2025!</strong></p>
+            <p>We were impressed by your enthusiasm, skills, and the potential you bring to the table. Get ready for an exciting journey of innovation, collaboration, and learning.</p>
+            <h3 class="section-heading">🗓️ Event Details</h3>
+            <ul class="event-details">
+              <li>📅 <strong>Dates:</strong> May 23 – May 25, 2025</li>
+              <li>📍 <strong>Location:</strong> Vemana Institute of Technology, Bengaluru</li>
+            </ul>
+            <p>More details about the event schedule, teams, and further instructions will be shared with you soon. Stay tuned to your inbox!</p>
+            <p>We can't wait to see what you build!</p>
+            <p class="sign-off">Best regards,<br /><strong>Vemana IEEE Team</strong></p>
+          </div>
+
+          <footer class="email-actions">
+            <button class="action-btn"><span class="material-icons-outlined">reply</span> Reply</button>
+            <button class="action-btn"><span class="material-icons-outlined">forward</span> Forward</button>
+            <button class="icon-btn emoji-btn" aria-label="Emoji"><span class="material-icons-outlined">insert_emoticon</span></button>
+          </footer>
+        </article>
+      </main>
+
+      <aside class="sidebar-right">
+        <button class="addon-btn" aria-label="Calendar">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" fill="#fff" stroke="#5f6368" stroke-width="1.5"/>
+            <text x="12" y="16" text-anchor="middle" font-size="9" font-weight="600" fill="#1a73e8">31</text>
+          </svg>
+        </button>
+        <button class="addon-btn" aria-label="Keep"><span class="material-icons-outlined keep-icon">lightbulb</span></button>
+        <button class="addon-btn" aria-label="Tasks"><span class="material-icons-outlined tasks-icon">check_circle</span></button>
+        <button class="addon-btn" aria-label="Contacts"><span class="material-icons-outlined">person</span></button>
+        <button class="addon-btn add-addon" aria-label="Get add-ons"><span class="material-icons-outlined">add</span></button>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
+
